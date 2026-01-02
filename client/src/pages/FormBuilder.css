@@ -1,0 +1,258 @@
+.form-builder {
+  display: grid;
+  grid-template-columns: 280px 1fr 320px;
+  min-height: calc(100vh - 65px);
+}
+
+/* Sidebar */
+.builder-sidebar {
+  background: var(--white);
+  border-right: 1px solid var(--gray-200);
+  padding: 1.5rem;
+  overflow-y: auto;
+}
+
+.sidebar-section {
+  margin-bottom: 2rem;
+}
+
+.sidebar-section h3 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--gray-700);
+  margin-bottom: 0.25rem;
+}
+
+.field-types {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.field-type-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  color: var(--gray-700);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.field-type-btn:hover {
+  background: var(--gray-100);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.field-type-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* Canvas */
+.builder-canvas {
+  background: var(--gray-50);
+  display: flex;
+  flex-direction: column;
+}
+
+.canvas-header {
+  background: var(--white);
+  border-bottom: 1px solid var(--gray-200);
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.form-details {
+  flex: 1;
+}
+
+.form-title-input {
+  width: 100%;
+  font-size: 1.5rem;
+  font-weight: 600;
+  border: none;
+  background: transparent;
+  color: var(--gray-900);
+  margin-bottom: 0.5rem;
+}
+
+.form-title-input:focus {
+  outline: none;
+}
+
+.form-description-input {
+  width: 100%;
+  font-size: 0.875rem;
+  border: none;
+  background: transparent;
+  color: var(--gray-500);
+  resize: none;
+}
+
+.form-description-input:focus {
+  outline: none;
+}
+
+.canvas-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.canvas-content {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+.empty-canvas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 400px;
+  text-align: center;
+  color: var(--gray-400);
+}
+
+.empty-canvas svg {
+  margin-bottom: 1rem;
+}
+
+.empty-canvas h3 {
+  font-size: 1.25rem;
+  color: var(--gray-600);
+  margin-bottom: 0.5rem;
+}
+
+.empty-canvas p {
+  margin-bottom: 1.5rem;
+}
+
+/* Fields List */
+.fields-list {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.field-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--white);
+  border: 2px solid var(--gray-200);
+  border-radius: var(--radius);
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.field-item:hover {
+  border-color: var(--gray-300);
+}
+
+.field-item.selected {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.field-item.dragging {
+  box-shadow: var(--shadow-lg);
+}
+
+.field-drag-handle {
+  color: var(--gray-400);
+  cursor: grab;
+  padding: 0.25rem;
+}
+
+.field-drag-handle:active {
+  cursor: grabbing;
+}
+
+.field-content {
+  flex: 1;
+}
+
+.field-label {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--gray-800);
+}
+
+.required-mark {
+  color: var(--danger);
+  margin-left: 0.25rem;
+}
+
+.field-type-tag {
+  font-size: 0.75rem;
+  color: var(--gray-400);
+  text-transform: capitalize;
+  margin-top: 0.25rem;
+}
+
+.field-delete-btn {
+  padding: 0.5rem;
+  background: transparent;
+  border: none;
+  color: var(--gray-400);
+  cursor: pointer;
+  border-radius: var(--radius);
+  transition: all 0.2s;
+}
+
+.field-delete-btn:hover {
+  color: var(--danger);
+  background: #FEE2E2;
+}
+
+/* Editor Sidebar */
+.builder-editor {
+  background: var(--white);
+  border-left: 1px solid var(--gray-200);
+  padding: 1.5rem;
+  overflow-y: auto;
+}
+
+.no-selection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--gray-400);
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .form-builder {
+    grid-template-columns: 240px 1fr 280px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .form-builder {
+    grid-template-columns: 1fr;
+  }
+
+  .builder-sidebar,
+  .builder-editor {
+    display: none;
+  }
+}

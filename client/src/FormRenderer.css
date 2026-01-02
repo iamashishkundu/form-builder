@@ -1,0 +1,136 @@
+.form-renderer {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.form-header {
+  background: var(--primary);
+  padding: 2rem;
+  color: var(--white);
+}
+
+.form-header h1 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.form-header p {
+  opacity: 0.9;
+  font-size: 0.9375rem;
+}
+
+.form-renderer form {
+  padding: 2rem;
+}
+
+.form-field {
+  margin-bottom: 1.5rem;
+}
+
+.field-label {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--gray-700);
+  margin-bottom: 0.5rem;
+}
+
+.required-mark {
+  color: var(--danger);
+  margin-left: 0.25rem;
+}
+
+.field-error {
+  display: block;
+  color: var(--danger);
+  font-size: 0.75rem;
+  margin-top: 0.375rem;
+}
+
+.form-input.error,
+.form-select.error,
+.form-textarea.error {
+  border-color: var(--danger);
+}
+
+/* Options Group */
+.options-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.option-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+}
+
+.option-item input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--primary);
+}
+
+.option-label {
+  font-size: 0.9375rem;
+  color: var(--gray-700);
+}
+
+/* Rating */
+.rating-group {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.rating-star {
+  background: transparent;
+  border: none;
+  padding: 0.25rem;
+  cursor: pointer;
+  color: var(--gray-300);
+  transition: all 0.2s;
+}
+
+.rating-star:hover,
+.rating-star.active {
+  color: #FBBF24;
+}
+
+.rating-star svg {
+  width: 28px;
+  height: 28px;
+  fill: currentColor;
+}
+
+.rating-value {
+  margin-left: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--gray-500);
+}
+
+/* File Upload */
+.file-upload {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 2rem;
+  border: 2px dashed var(--gray-300);
+  border-radius: var(--radius);
+  color: var(--gray-400);
+  cursor: pointer;
+}
+
+.file-upload:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.submit-btn {
+  margin-top: 1rem;
+}

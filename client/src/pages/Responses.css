@@ -1,0 +1,129 @@
+.responses-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.responses-header h1 {
+  font-size: 1.5rem;
+  color: var(--gray-900);
+  margin-top: 0.5rem;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--gray-500);
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.back-link:hover {
+  color: var(--primary);
+}
+
+.responses-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+/* Response List */
+.responses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.response-card {
+  overflow: hidden;
+}
+
+.response-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.response-header:hover {
+  background: var(--gray-50);
+}
+
+.response-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.response-number {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.response-date {
+  font-size: 0.875rem;
+  color: var(--gray-600);
+}
+
+.response-time {
+  font-size: 0.75rem;
+  color: var(--gray-400);
+  padding: 0.25rem 0.5rem;
+  background: var(--gray-100);
+  border-radius: var(--radius-sm);
+}
+
+.response-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--gray-400);
+}
+
+/* Response Details */
+.response-details {
+  border-top: 1px solid var(--gray-100);
+  padding: 1.5rem;
+  background: var(--gray-50);
+}
+
+.answer-item {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.answer-item:last-child {
+  border-bottom: none;
+}
+
+.answer-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--gray-600);
+}
+
+.answer-value {
+  font-size: 0.875rem;
+  color: var(--gray-800);
+}
+
+@media (max-width: 768px) {
+  .answer-item {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .response-info {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}
